@@ -40,6 +40,37 @@ DSA-Link-Prediction-Project/
 ├── README.md
 └── lab_exam3_project.zip
 ```
+## ▶️ How to Run
+
+### Prerequisites
+- Python 3 installed.
+- All project files downloaded into the same folder.
+
+### Steps
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Tisyha/DSA-Link-Prediction-Project.git
+```
+
+2. Open the project folder:
+
+```bash
+cd DSA-Link-Prediction-Project
+```
+
+3. Run the main Python program:
+
+```bash
+python link_prediction.py
+```
+
+4. Enter a positive integer when prompted for K.
+
+5. View the generated results in:
+   - `Jaccard.txt`
+   - `Katz.txt`
 
 ## 🧪 Testing
 
