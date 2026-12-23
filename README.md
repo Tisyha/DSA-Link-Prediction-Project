@@ -2,21 +2,33 @@
 
 ## 📌 About the Project
 
-This project focuses on predicting potential links between nodes in a graph network using graph-based link prediction algorithms.
+This project implements graph-based link prediction techniques to identify potential connections between nodes in a network.
 
-It implements two algorithms:
-- Jaccard Similarity
-- Katz Index
+It uses two algorithms:
 
-The project also includes Python test cases and result files to verify the implementations.
+- **Jaccard Similarity**
+- **Katz Index**
+
+The project processes a graph dataset, calculates link prediction scores, and generates the top K potential links.
 
 ## 🧠 Algorithms Implemented
 
 ### 1. Jaccard Similarity
+
 Measures the similarity between two nodes based on their common neighbours.
 
 ### 2. Katz Index
+
 Measures the connectivity between nodes by considering paths of different lengths in a graph.
+
+## 📊 Project Execution Details
+
+The program was successfully tested with:
+
+- Total students (nodes): 327
+- Total candidate pairs: 47,483
+- Number of predictions generated: 20
+- Algorithms: Jaccard Similarity and Katz Index
 
 ## 🛠️ Technologies Used
 
@@ -40,45 +52,54 @@ DSA-Link-Prediction-Project/
 ├── README.md
 └── lab_exam3_project.zip
 ```
+
 ## ▶️ How to Run
 
 ### Prerequisites
+
 - Python 3 installed.
-- All project files downloaded into the same folder.
+- Git installed (for cloning the repository).
 
 ### Steps
 
-1. Clone the repository:
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/Tisyha/DSA-Link-Prediction-Project.git
 ```
 
-2. Open the project folder:
+**2. Open the project folder**
 
 ```bash
 cd DSA-Link-Prediction-Project
 ```
 
-3. Run the main Python program:
+**3. Run the main program**
 
 ```bash
 python link_prediction.py
 ```
 
-4. Enter a positive integer when prompted for K.
+**4. Enter the value of K**
 
-5. View the generated results in:
-   - `Jaccard.txt`
-   - `Katz.txt`
+Enter a positive integer, such as `20`, when prompted.
+
+**5. View the generated results**
+
+- `Jaccard.txt`
+- `Katz.txt`
+
+These files contain the top K predicted links and their corresponding scores.
 
 ## 🧪 Testing
 
-The project includes three test cases:
+The project includes three Python test files:
 
-- test_caseA.py
-- test_caseB.py
-- test_caseC.py
+```bash
+python test_caseA.py
+python test_caseB.py
+python test_caseC.py
+```
 
 ## 👩‍💻 Author
 
@@ -98,3 +119,4 @@ B.Tech Computer Science Engineering Student
 - Add graph visualisations.
 - Improve algorithm efficiency.
 - Explore larger graph datasets.
+- Develop an interactive interface for link prediction.
