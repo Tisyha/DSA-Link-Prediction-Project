@@ -1,0 +1,157 @@
+# LINK PREDICTION PROJECT
+
+## 1. Introduction
+
+Link Prediction is a technique used in graph theory to predict possible future connections between nodes in a network.
+
+In this project, we predict which students may form connections in the future based on their existing connections.
+
+## 2. Dataset Description
+
+The dataset used is `contact-high-school-proj-graph.txt`.
+
+- Number of nodes: 327
+- Number of existing edges: 5,818
+- Each line contains two student IDs and a weight.
+- The weight is ignored, and every connection is treated as 1.
+- The graph is undirected, meaning a connection between two students works in both directions.
+
+## 3. Graph Representation
+
+The graph is represented using an Adjacency List.
+
+A Python dictionary is used, where:
+- Each key represents a student.
+- Each value is a set containing that student's connected students.
+
+Sets help avoid duplicate connections.
+
+## 4. Link Prediction Algorithms
+
+### A. Jaccard Coefficient
+
+Jaccard Coefficient measures the similarity between two students by comparing their common neighbours with their total unique neighbours.
+
+Formula:
+
+Jaccard(u,v) = Common Neighbours / Total Unique Neighbours
+
+A higher score indicates a stronger possibility of a future connection.
+
+### B. Katz Score
+
+Katz Score predicts possible connections by considering the number of paths between two students.
+
+In this project:
+- Path lengths from 2 to 6 are considered.
+- Beta (β) is set to 0.1.
+- Shorter paths receive greater importance through the beta weighting.
+
+A higher Katz score indicates a stronger possibility of a future connection.
+
+## 5. Candidate Edge Generation
+
+The program generates all possible pairs of students who do not already have a connection.
+
+Existing edges are excluded because the project aims to predict new connections.
+
+## 6. Ranking and Output
+
+The candidate pairs are scored using both algorithms.
+
+The scores are sorted in descending order, and the user can enter a value K to display the top K predictions.
+
+The results are saved in two output files:
+
+1. `Jaccard.txt`
+2. `Katz.txt`
+
+## 7. Programming Language and Libraries
+
+- Programming language: Python
+- Data structures: Dictionary and Set
+- No external graph libraries are used.
+
+## 8. Conclusion
+
+This project demonstrates how graph-based algorithms can be used to predict future connections in a social network.
+
+Jaccard Coefficient uses common neighbours, while Katz Score considers paths of different lengths to identify possible new connections.# LINK PREDICTION PROJECT
+
+## 1. Introduction
+
+Link Prediction is a technique used in graph theory to predict possible future connections between nodes in a network.
+
+In this project, we predict which students may form connections in the future based on their existing connections.
+
+## 2. Dataset Description
+
+The dataset used is `contact-high-school-proj-graph.txt`.
+
+- Number of nodes: 327
+- Number of existing edges: 5,818
+- Each line contains two student IDs and a weight.
+- The weight is ignored, and every connection is treated as 1.
+- The graph is undirected, meaning a connection between two students works in both directions.
+
+## 3. Graph Representation
+
+The graph is represented using an Adjacency List.
+
+A Python dictionary is used, where:
+- Each key represents a student.
+- Each value is a set containing that student's connected students.
+
+Sets help avoid duplicate connections.
+
+## 4. Link Prediction Algorithms
+
+### A. Jaccard Coefficient
+
+Jaccard Coefficient measures the similarity between two students by comparing their common neighbours with their total unique neighbours.
+
+Formula:
+
+Jaccard(u,v) = Common Neighbours / Total Unique Neighbours
+
+A higher score indicates a stronger possibility of a future connection.
+
+### B. Katz Score
+
+Katz Score predicts possible connections by considering the number of paths between two students.
+
+In this project:
+- Path lengths from 2 to 6 are considered.
+- Beta (β) is set to 0.1.
+- Shorter paths receive greater importance through the beta weighting.
+
+A higher Katz score indicates a stronger possibility of a future connection.
+
+## 5. Candidate Edge Generation
+
+The program generates all possible pairs of students who do not already have a connection.
+
+Existing edges are excluded because the project aims to predict new connections.
+
+## 6. Ranking and Output
+
+The candidate pairs are scored using both algorithms.
+
+The scores are sorted in descending order, and the user can enter a value K to display the top K predictions.
+
+The results are saved in two output files:
+
+1. `Jaccard.txt`
+2. `Katz.txt`
+
+## 7. Programming Language and Libraries
+
+- Programming language: Python
+- Data structures: Dictionary and Set
+- No external graph libraries are used.
+
+## 8. Conclusion
+
+This project demonstrates how graph-based algorithms can be used to predict future connections in a social network.
+
+Jaccard Coefficient uses common neighbours, while Katz Score considers paths of different lengths to identify possible new connections.
